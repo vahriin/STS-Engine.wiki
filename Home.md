@@ -1,1 +1,1 @@
-Welcome to the STS-Engine wiki!
+STS (расшифровывается как "Space Text Strategy", "космическая текстовая стратегия") - рабочее название проекта- попытки реинкарнации и переосмысления Founders Online.
